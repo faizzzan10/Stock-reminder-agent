@@ -91,6 +91,5 @@ def main():
     reminder = write_reminder(report)
     result = send_telegram(reminder)
     print("Sent:", result.get("ok"))
-
-if _name_ == "_main_":
-    main()
+    
+main()
